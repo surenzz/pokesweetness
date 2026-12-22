@@ -592,6 +592,12 @@ ol > li::marker {
     text-decoration: none;
 }
 
+.home-page .footer-credit,
+.home-page .footer-credit:is(:hover, :focus-visible) {
+    color: inherit;
+    font-weight: 400;
+}
+
 .home-page .footer-credit strong {
     color: var(--brand-pink);
 }
