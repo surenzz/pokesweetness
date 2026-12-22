@@ -783,6 +783,17 @@ ol > li::marker {
     letter-spacing: normal;
 }
 
+@media (max-width: 768px) {
+    .home-brand .order-line {
+        display: block;
+        text-align: center;
+    }
+
+    .home-brand .order-line::before {
+        display: none;
+    }
+}
+
 .order-line .order-heart {
     color: var(--brand-pink);
     font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
