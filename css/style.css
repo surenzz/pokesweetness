@@ -54,6 +54,18 @@ p {
     font-size: 115%;
 }
 
+@media (max-width: 402px) {
+    .recipe-intro {
+        container-type: inline-size;
+    }
+
+    .recipe-intro .created {
+        font-size: min(1.5rem, 7.7cqi);
+        line-height: 1.35;
+        white-space: nowrap;
+    }
+}
+
 .created {
     font-weight: 600;
 }
@@ -203,6 +215,11 @@ html body a[href]:not(.intro-name .brand-link, .recipe-tile, .footer-credit):foc
     .intro {
     font-size: 3.5rem;
     /* Reduce heading size for mobile */
+    }
+
+    .recipe-intro #recipe-title {
+        line-height: 1.12;
+        padding-block: 0.19em;
     }
 
     .small-p {
@@ -726,7 +743,10 @@ ol > li::marker {
 }
 
 .recipe-text {
-    padding: 0.9rem 1.2rem 1.1rem;
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 1rem 1.2rem;
     text-align: center;
 }
 
@@ -766,12 +786,12 @@ ol > li::marker {
     margin-bottom: 2.5rem;
 }
 
-.site-footer .footer-subline,
-.home-brand .order-line {
+.site-footer .footer-subline {
     font-size: 1.1rem;
 }
 
 .home-brand .order-line {
+    font-size: 1.32rem;
     display: grid;
     grid-template-columns: max-content 1fr;
     margin: 0.4rem 0 0;
