@@ -1,5 +1,13 @@
 @font-face {
     font-family: "Arial Rounded Site";
+    src: url("../fonts/arial-rounded-active/Arial Rounded MT Std Bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Arial Rounded Site";
     src: url("../fonts/arial-rounded-active/Arial Rounded MT Std Light/Arial Rounded MT Std Light.otf") format("opentype");
     font-weight: 300;
     font-style: normal;
@@ -138,7 +146,7 @@ a {
     font-weight: 700;
 }
 
-a:hover {
+a:hover:not(.brand-link) {
     color: #ff4500;
     /* Hover effect color */
 }
@@ -319,7 +327,7 @@ a:hover {
     width: 600px;
 }
 
-.recipe-title h1 {
+.recipe-title :is(h1, h2) {
     font-size: 22px;
     font-weight: bold;
     color: #333;
@@ -336,6 +344,8 @@ a:hover {
 .recipe-info {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     padding: 15px 0;
     border-top: 1px solid #e0e0e0;
     border-bottom: 1px solid #e0e0e0;
@@ -572,8 +582,14 @@ ol > li::marker {
     --brand-pink: #b64b71;
 }
 
-.home-page #name,
-.home-page #name a {
+.home-page .brand-link {
+    color: #212121;
+    text-decoration: none;
+}
+
+.home-page .brand-link:hover,
+.home-page .brand-link:focus-visible,
+.home-page #name {
     color: var(--brand-pink);
 }
 
@@ -681,16 +697,23 @@ ol > li::marker {
 .recipe-text h2 {
     margin: 0;
     font-size: 1.05rem;
-    font-weight: 500;
+    font-weight: 700;
 }
 
 .recipe-tile:hover .recipe-text h2 {
     color: #b64b71;
 }
 
+.site-footer,
+.site-footer p {
+    font-family: inherit;
+    font-weight: inherit;
+}
+
 .site-footer {
     margin-top: clamp(2rem, 4vw, 3.2rem);
     font-size: 1rem;
+    font-weight: 400;
     color: rgba(21, 21, 21, 0.65);
     text-align: center;
 }
